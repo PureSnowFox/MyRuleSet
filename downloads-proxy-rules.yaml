@@ -9,6 +9,7 @@ payload:
   - DOMAIN-SUFFIX,googlesource.com
   - DOMAIN-SUFFIX,drivers.amd.com
   - DOMAIN-SUFFIX,download.amd.com
+  - DOMAIN-SUFFIX,vrchat.cloud
   - DOMAIN-SUFFIX,nixos.org
   - DOMAIN-SUFFIX,imgg.dev
   - DOMAIN-SUFFIX,maa-ota.annangela.cn
